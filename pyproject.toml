@@ -1,6 +1,6 @@
 [project]
 name = "pocketbase"
-version = "0.17.1"
+version = "0.17.3"
 description = "PocketBase SDK for python."
 authors = [
     { name = "Vithor Jaeger", email = "vaphes@gmail.com" },
@@ -34,7 +34,7 @@ dev = [
 ]
 
 [build-system]
-requires = ["uv_build>=0.9.8,<0.10.0"]
+requires = ["uv_build>=0.9.8,<0.12.0"]
 build-backend = "uv_build"
 
 [tool.ruff]
